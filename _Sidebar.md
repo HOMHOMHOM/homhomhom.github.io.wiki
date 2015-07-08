@@ -1,9 +1,5 @@
 [HOMHOMHOM.COM](http://homhomhom.com)
 
-[TWITTER](https://twitter.com/cloudshipunknow)
+[TWITTER](https://twitter.com/homhomhom33)
 
-[TUMBLR](https://homhomhom.tumblr.com)
-
-[FACEBOOK](https://www.facebook.com/CloudShipUnknow)
-
-[GOOGLE+](https://google.com/+Homhomhom)
+[INSTAGRAM] (http://instagram.com/homhomhom33)
