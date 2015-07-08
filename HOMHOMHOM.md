@@ -1,2 +1,1 @@
-# [homhomhom](http://homhomhom.com)
-## records of the eternal now
+## [records of the eternal now](http://homhomhom.com)
